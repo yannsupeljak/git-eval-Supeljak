@@ -2,7 +2,7 @@
 """Mini-outil de diagnostic réseau pour le projet BTS CIEL."""
 
 ADRESSE_IP = "192.168.10.20"
-MASQUE = None  # TODO : remplace None par "255.255.255.0"
+MASQUE = "255.255.255.0"
 
 
 def afficher_config():
